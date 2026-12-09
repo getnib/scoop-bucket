@@ -1,12 +1,12 @@
 {
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "Minimal Rust AI agent loop: one bash tool, editable transcript, cost meter",
   "homepage": "https://getnib.github.io/nib/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/getnib/nib/releases/download/v0.2.6/nib-v0.2.6-x86_64-pc-windows-msvc.zip",
-      "hash": "4f3ea376dff34042ac48e04d560ccb39fed2135cfb372c70a9bf337223757a8c"
+      "url": "https://github.com/getnib/nib/releases/download/v0.2.7/nib-v0.2.7-x86_64-pc-windows-msvc.zip",
+      "hash": "03cf6e1a7bd1a9d8e9130c7fbfba717d5303758c3d058acd14979ec2524d0d46"
     }
   },
   "bin": "nib.exe",
