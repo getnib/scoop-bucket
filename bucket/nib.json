@@ -6,7 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/getnib/nib/releases/download/v0.2.15/nib-v0.2.15-x86_64-pc-windows-msvc.zip",
-      "hash": "7a15135073925a09fc7e8097c3be409771b8b01f55facd1a089bd38216223d4d"
+      "hash": "44a232a5e1b9ba472389200c81374e3fef89184193720634677a60f57ba9a6a1"
+    },
+    "arm64": {
+      "url": "https://github.com/getnib/nib/releases/download/v0.2.15/nib-v0.2.15-aarch64-pc-windows-msvc.zip",
+      "hash": "c9068c1930ada8b100dadf8a8da6528b727ec20d5c7fb3e289bfed5dce870157"
     }
   },
   "bin": "nib.exe",
@@ -17,6 +21,9 @@
     "architecture": {
       "64bit": {
         "url": "https://github.com/getnib/nib/releases/download/v$version/nib-v$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/getnib/nib/releases/download/v$version/nib-v$version-aarch64-pc-windows-msvc.zip"
       }
     },
     "hash": {
